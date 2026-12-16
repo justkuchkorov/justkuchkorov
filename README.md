@@ -13,7 +13,7 @@ at 200 Hz with no lost samples. An LED flash, found by my code in the video and 
 syncs the two clocks with no drift within one video frame. Each accelerometer is calibrated per
 axis, a complementary filter gives roll and pitch, and the run plays with its video in Foxglove.
 
-![Three pours with the rig on: the video beside the IMU graphs](https://raw.githubusercontent.com/justkuchkorov/mini-capture-rig/main/docs/clip_pour.gif)
+<img src="https://raw.githubusercontent.com/justkuchkorov/mini-capture-rig/main/docs/clip_pour.gif" width="460" alt="Three pours with the rig on: the video beside the IMU graphs">
 
 ## BSc thesis
 
